@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="36" fill="#111827"/>
+  <path d="M66 88c0-22.1 17.9-40 40-40h18v28h-18c-6.6 0-12 5.4-12 12s5.4 12 12 12h44c22.1 0 40 17.9 40 40s-17.9 40-40 40h-18v-28h18c6.6 0 12-5.4 12-12s-5.4-12-12-12h-44c-22.1 0-40-17.9-40-40Z" fill="#f9fafb"/>
+  <path d="M82 178 174 78" stroke="#ef4444" stroke-width="18" stroke-linecap="round"/>
+  <text x="128" y="226" font-family="Menlo, monospace" font-size="26" text-anchor="middle" fill="#93c5fd">HF</text>
+</svg>

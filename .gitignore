@@ -1,0 +1,20 @@
+.DS_Store
+
+# Runtime output
+/cache/
+/logs/
+/run_output/
+/app/env/
+/app/__pycache__/
+/app/*.pyc
+
+# Local editor / assistant metadata
+/ENVIRONMENT
+/AGENTS.md
+/CLAUDE.md
+/GEMINI.md
+/QWEN.md
+/.clinerules
+/.cursorrules
+/.geminiignore
+/.windsurfrules

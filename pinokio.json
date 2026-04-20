@@ -1,0 +1,5 @@
+{
+  "title": "HF Symlink Repro",
+  "description": "Windows-focused Hugging Face cache symlink repro harness for testing exact and forced-race scenarios.",
+  "icon": "icon.svg"
+}
