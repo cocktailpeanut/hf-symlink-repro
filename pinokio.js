@@ -13,7 +13,6 @@ module.exports = {
 
     if (info.running("install.js")) {
       items.push({
-        default: true,
         icon: "fa-solid fa-plug",
         text: "Installing",
         href: "install.js"
@@ -23,7 +22,6 @@ module.exports = {
 
     if (!installed) {
       items.push({
-        default: true,
         icon: "fa-solid fa-plug",
         text: "Install 0.36.2",
         href: "install.js",
@@ -49,7 +47,6 @@ module.exports = {
     }
 
     items.push({
-      default: true,
       icon: "fa-solid fa-bug",
       text: "Forced race / env off",
       href: "start.js",
