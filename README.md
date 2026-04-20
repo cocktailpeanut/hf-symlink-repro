@@ -29,6 +29,7 @@ Windows-focused Pinokio launcher for reproducing and validating Hugging Face Hub
 - `forced-race` is the deterministic validation path.
 - `exact` is closer to the real bug, but it may not fail on every machine or every run.
 - This launcher is Windows-focused. On macOS/Linux, `forced-race` still helps test whether a given `huggingface_hub` version respects the env toggle.
+- The launcher defaults to `25` attempts. Forced-race runs still stop on the first reproduced failure unless you explicitly pass `keep_going=true`.
 
 ## Programmatic Access
 
